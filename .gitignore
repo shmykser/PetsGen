@@ -1,0 +1,86 @@
+# ==========================
+# Core
+# ==========================
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+
+# ==========================
+# Python
+# ==========================
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+
+# Packaging / build
+build/
+dist/
+downloads/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.eggs/
+eggs/
+sdist/
+var/
+lib/
+lib64/
+parts/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env/
+.python-version
+
+# Testing / coverage
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE / Editor
+.vscode/
+.idea/
+
+# Logs
+logs/
+*.log
+
+# ==========================
+# Project-specific
+# ==========================
+# Secrets
+.env
+.env.*
+
+# Generated assets
+generated_creatures/
+outputs/
+runs/
+
+# Model weights / large binaries
+*.ckpt
+*.safetensors
+*.pt
+*.bin
+
+# Caches
+.cache/
+cache/
+
+
